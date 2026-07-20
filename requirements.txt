@@ -1,0 +1,3 @@
+# No external Python packages are required.
+# This project uses Python standard-library modules including:
+# threading, tkinter, time, random, uuid, datetime and pathlib.
